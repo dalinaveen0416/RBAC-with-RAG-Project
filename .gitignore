@@ -1,0 +1,36 @@
+.env
+cat > .gitignore << 'EOF'
+# Environment
+.env
+
+# Database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Vector store
+vector_store/
+
+# Uploaded documents
+documents/
+
+# Chat history
+chat_history.json
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
