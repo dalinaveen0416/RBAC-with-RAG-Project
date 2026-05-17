@@ -138,7 +138,7 @@ pip install -r requirements.txt
 Create `.env` file:
 
 ```env
-OPENAI_API_KEY=your_openai_api_key
+GROQ_API_KEY=your_openai_api_key
 SECRET_KEY=your_secret_key
 DATABASE_URL=sqlite:///./rbac_rag.db
 ALGORITHM=HS256
